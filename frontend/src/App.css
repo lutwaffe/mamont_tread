@@ -1,0 +1,17 @@
+.App {
+  min-height: 100vh;
+}
+
+main {
+  display: flex;
+  flex-direction: column;
+}
+
+.yellow-text {
+  color: #f9c74f;
+}
+
+.yellow-line {
+  border-bottom: 2px solid #f9c74f;
+  margin: 10px 0;
+}
